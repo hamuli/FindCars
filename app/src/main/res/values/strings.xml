@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">FindCares</string>
+       <string name="car1">Toyota Corolla</string>
+         <string name="car2">Ford F-Series</string>
+         <string name="car3">Tesla Model Y</string>
+         <string name="car4">Honda CR-V</string>
+         <string name="car5">Chevrolet Silverado</string>
+         <string name="car6">Toyota Camry:</string>
+         <string name="car7">Ford F-Series</string>
+         <string name="car8">Tesla Model Y</string>
+         <string name="car9">Honda CR-V</string>
+         <string name="car10">Chevrolet Silverado</string>
+         <string name="car11">Honda CR-V</string>
+         <string name="car12">Chevrolet Silverado</string>
+         <string name="car13">Toyota RAV4::</string>
+         <string name="car14">Honda CR-V</string>
+         <string name="car15">Ram Pickup</string>
+         <string name="car16">Toyota Highlander</string>
+         <string name="car17">GMC Sierra</string>
+</resources>
